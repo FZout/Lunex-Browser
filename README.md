@@ -1,389 +1,422 @@
-# 🌙 Lunex
+# 🌙 LUNEX
 
-### The web, on your terms.
+### Your browser. Your rules.
 
-**A different approach to everyday browsing.**
+**A modern Chromium-based desktop browser built for freedom, privacy, and a better browsing experience.**
 
-Lunex is an independent desktop browser project built around Chromium and Electron. It brings everyday browsing, privacy-focused sessions, Tor connectivity, customization, and integrated AI tools into one modern interface.
+Lunex brings together a carefully designed interface, multiple browsing environments, Tor connectivity, browser extensions, and AI integration.
 
-No overloaded workspace. No complicated setup just to browse privately. No unnecessary distractions.
+Built independently. Designed with purpose. Constantly evolving.
 
-Just a browser designed to give you more control over how you experience the web.
-
-![Version](https://img.shields.io/badge/version-0.8.12-8B5CF6?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-active_development-2563EB?style=for-the-badge)
-![Engine](https://img.shields.io/badge/engine-Chromium-4285F4?style=for-the-badge)
-![Framework](https://img.shields.io/badge/framework-Electron-47848F?style=for-the-badge)
-
----
-
-## Meet Lunex
-
-Most browsers offer a private window. Lunex takes a broader approach.
-
-Instead of treating privacy as a single switch, Lunex is being developed around different browsing environments, each designed for a different purpose.
-
-Regular browsing when you want convenience. Private sessions when you want less local persistence. Tor browsing when you want an additional layer of network privacy.
-
-All accessible from a unified desktop experience.
-
-**One browser. Different ways to explore.**
-
-> Lunex is an independent project in active development. It is not affiliated with Google, the Chromium project, the Tor Project, or Electron.
+<p align="center">
+  <img src="https://img.shields.io/badge/LUNEX-v1.2.0-8B5CF6?style=for-the-badge&labelColor=111827" alt="Lunex Version">
+  <img src="https://img.shields.io/badge/ENGINE-Chromium-4285F4?style=for-the-badge&labelColor=111827" alt="Chromium">
+  <img src="https://img.shields.io/badge/FRAMEWORK-Electron-9FEAF9?style=for-the-badge&labelColor=111827" alt="Electron">
+  <img src="https://img.shields.io/badge/STATUS-In_Development-22C55E?style=for-the-badge&labelColor=111827" alt="Development Status">
+</p>
 
 ---
 
-## A browser that feels different
+## Not just another browser.
 
-*Add an actual Lunex interface screenshot here.*
+The modern web has become increasingly complex. Browsers are packed with features, services, and interfaces that don't always make the experience better.
 
-`docs/assets/lunex-preview.png`
+Lunex takes a different direction.
 
-The interface is an important part of Lunex.
+It's built around the idea that a browser should be **beautiful, flexible, familiar, and under your control**.
 
-Lunex aims to combine the familiarity of a Chromium-based browser with its own visual identity: clean tabs, balanced spacing, subtle visual effects, accessible controls, and a browsing experience that feels modern without becoming distracting.
+Rather than forcing everything into one browsing environment, Lunex provides different ways to explore the internet — from regular everyday browsing to private sessions and Tor connectivity.
 
-The goal isn't to redesign the web.
+All within one application.
 
-It's to make the browser around it better.
-
----
-
-## Three ways to browse
-
-Privacy isn't the same for everyone, and it isn't the same in every situation.
-
-Lunex is designed around three browsing modes.
-
-| | 🌐 Normal | 🕶️ Private | 🧅 Tor |
-|---|---|---|---|
-| Purpose | Everyday browsing | Reduced local persistence | Network privacy |
-| Browsing session | Regular | RAM-focused | Tor-connected |
-| Persistent history | Supported | Designed to avoid it | Designed to avoid it |
-| Network routing | Direct | Direct | Tor network |
-| Identity separation | Standard profile | Separate environment | Separate environment |
-| Main benefit | Convenience | Local privacy | Network-level privacy |
-
-### 🌐 Normal Mode
-
-Your everyday browsing environment.
-
-Use your preferred search engine, manage tabs, browse familiar websites, and access supported browser extensions.
-
-Designed for regular use without sacrificing the visual consistency of Lunex.
-
-### 🕶️ Private Mode
-
-A browsing environment designed to minimize persistent session data.
-
-Lunex's RAM-only private-session architecture is intended to keep temporary browsing information in memory rather than maintaining an ordinary persistent browsing profile.
-
-The aim is simple: private sessions should leave less browsing information behind on the device.
-
-**Important:** RAM-only sessions do not guarantee that no traces remain anywhere on the operating system. Private browsing also does not hide your IP address from websites or your internet provider.
-
-### 🧅 Tor Mode
-
-A separate browsing environment designed to route supported browser traffic through the Tor network.
-
-Tor can help obscure your public IP address from destination websites and reduce direct network traceability.
-
-But Tor connectivity alone does not make a browser equivalent to Tor Browser.
-
-Lunex is not Tor Browser and does not currently claim the same level of anonymity, fingerprinting protection, or security auditing.
+**Less friction. More control. A browser that feels like yours.**
 
 ---
 
-## Built for more than browsing
+## ✦ What makes Lunex different?
 
-### 🧩 Chrome extension support
-
-Lunex is being developed with support for compatible Chrome extensions.
-
-The objective is to let users extend the browser without sacrificing its own interface and identity.
-
-Extension compatibility can vary, and individual extensions may introduce additional privacy or security risks.
-
-### 🤖 AI within reach
-
-Lunex explores integrated access to AI assistants directly from the browsing interface.
-
-The goal is to make it easier to work with AI tools without constantly switching between separate windows.
-
-Planned and evolving integrations may include services such as:
-
-- ChatGPT
-- Gemini
-- Microsoft Copilot
-- Other web-based AI services
-
-Availability and compatibility depend on the development version and the respective services.
-
-AI services are external providers and may process information according to their own privacy policies.
-
-### 🎨 A customizable experience
-
-Lunex is designed to feel personal without becoming unnecessarily complicated.
-
-From its visual appearance to the way browsing controls are organized, customization is part of the project's direction.
-
-The long-term goal is to provide meaningful choices while preserving a consistent and recognizable interface.
-
-### 📑 Tab management without the clutter
-
-Tabs should be easy to understand, easy to reach, and comfortable to use.
-
-Lunex focuses on a compact, visually organized tab interface, with attention to active-tab visibility, spacing, and window management.
-
-### 🔍 Your search, your choice
-
-Lunex supports the idea of search engine choice rather than forcing every user into the same browsing workflow.
-
-Search engine availability and configuration may vary between releases.
-
----
-
-## Under the hood
-
-Lunex does not attempt to build an entirely new web-rendering engine.
-
-Instead, it builds a distinct browser experience using established technologies.
-
-| Component | Technology | Role |
+| | Feature | Experience |
 |---|---|---|
-| Web engine | Chromium | Website rendering and compatibility |
-| Desktop framework | Electron | Application windows and desktop integration |
-| Interface | Web technologies | Browser UI and interaction |
-| Private browsing | In-memory session architecture | Reduced local session persistence |
-| Tor integration | Tor network | Privacy-focused network routing |
-| Extensions | Chromium extension ecosystem | Browser customization |
+| 🌙 | **Distinctive interface** | A modern visual identity with carefully designed controls, tabs, and layouts. |
+| 🛡️ | **Separate browsing environments** | Normal, Private, and Tor modes for different browsing needs. |
+| 🕶️ | **RAM-only private sessions** | Designed to reduce persistent local browsing data. |
+| 🧅 | **Integrated Tor connectivity** | Access Tor-based network routing without switching applications. |
+| 🧩 | **Extension support** | Compatibility with supported Chromium extensions. |
+| 🤖 | **AI integration** | Convenient access to supported AI assistants from the browser interface. |
+| 🎨 | **Customization** | An interface designed to adapt to different preferences. |
+| ⚡ | **Chromium foundation** | Modern web compatibility through an established rendering engine. |
 
-### Why Chromium?
+Lunex is not trying to replace every feature of every browser.
 
-Because web compatibility matters.
-
-Chromium provides a mature rendering foundation with support for modern websites, web standards, and a large existing ecosystem.
-
-Using Chromium allows Lunex development to focus on its own interface, browsing environments, and user-facing functionality.
-
-### Why Electron?
-
-Electron makes it possible to combine Chromium-based rendering with desktop application capabilities.
-
-It also comes with trade-offs.
-
-Electron applications can use more memory than lightweight native applications, and their security depends heavily on correct configuration, process isolation, dependency maintenance, and timely updates.
-
-Lunex is not intended to hide those trade-offs.
+It's building a more focused experience around the features that matter.
 
 ---
 
-## Privacy is a design decision, not a marketing promise
+## Three modes. One browser.
 
-Lunex is privacy-focused in its goals and architecture.
+Different activities require different levels of privacy and convenience.
 
-That does **not** mean every feature has been independently audited, every tracking technique is blocked, or every browsing mode provides anonymity.
+Lunex brings them together without making the experience unnecessarily complicated.
 
-A few important distinctions:
+```text
+                    L U N E X
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+      🌐 NORMAL      🕶️ PRIVATE       🧅 TOR
+          │              │              │
+     Everyday        RAM-focused     Tor network
+      browsing        sessions         routing
+          │              │              │
+     Convenience     Local privacy   Network privacy
+          │              │              │
+          └──────────────┼──────────────┘
+                         │
+                 ONE EXPERIENCE
+```
 
-**Private browsing is not anonymity.**  
-A private session can reduce local data persistence without hiding network activity from websites or network operators.
+### 🌐 Normal — Everything you need, every day.
 
-**Tor routing is not complete fingerprint protection.**  
-A website may still recognize a browser through its configuration, behavior, or exposed browser characteristics.
+The standard Lunex browsing experience.
 
-**Chromium-based does not automatically mean secure.**  
-Security depends on the Chromium version, Electron version, update process, application configuration, and the handling of untrusted web content.
+Designed for regular web use with a familiar workflow, search engine options, tab management, and supported extensions.
 
-**External services have their own rules.**  
-Search engines, extensions, websites, and AI integrations may collect or process data independently of Lunex.
+**Comfortable. Flexible. Familiar.**
 
-Lunex's objective is to build a browser where privacy boundaries are clearer and users have more control over their browsing environments.
+### 🕶️ Private — Leave less behind.
 
-Security claims will need to be supported by implementation details, testing, and review as the project matures.
+Private Mode uses a RAM-focused session architecture designed to minimize persistent browsing information.
+
+Instead of relying on an ordinary persistent profile, temporary session data is intended to remain in memory.
+
+This can help reduce locally retained browsing history and session information.
+
+Private Mode does not hide your IP address or guarantee that the operating system, websites, or network providers retain no information.
+
+**Less local persistence. More separation.**
+
+### 🧅 Tor — A different route through the web.
+
+Tor Mode introduces a separate browsing environment with Tor network connectivity.
+
+Tor routes traffic through a network of relays, helping to obscure the user's public IP address from destination websites.
+
+Lunex's Tor integration is separate from the official Tor Browser and should not be assumed to provide equivalent anonymity or fingerprinting protections.
+
+**Another layer of network privacy.**
 
 ---
 
-## Development status
+## Designed around the experience
 
-**Current development version: `v0.8.12`**
+A browser is something you interact with constantly.
 
-Lunex is an evolving software project, not a finished commercial browser.
+Every tab, animation, menu, and transition contributes to how it feels.
 
-The project has progressed beyond an initial interface concept and includes ongoing work on browsing modes, browser controls, integrations, and the overall desktop experience.
+Lunex focuses on a consistent interface where visual design and functionality belong together.
 
-However, development builds may contain bugs, incomplete features, unexpected behavior, and security limitations.
+### A cleaner workspace
 
-### Development priorities
+A compact tab interface, clear active-tab indicators, carefully balanced spacing, and reduced visual clutter.
 
-| Area | Direction |
+### Useful controls, where you need them
+
+Browsing modes, search, tabs, and essential browser actions are designed to remain accessible without dominating the screen.
+
+### A recognizable identity
+
+Lunex isn't intended to look like a generic Electron application.
+
+Its interface is part of the project itself, with an evolving design language built around simplicity, contrast, and subtle visual details.
+
+### Personal by design
+
+Customization is part of the long-term direction, allowing the experience to evolve without sacrificing usability or visual consistency.
+
+---
+
+## Beyond the address bar
+
+### 🧩 Extensions
+
+Lunex includes ongoing work on Chromium extension compatibility, including Chrome Web Store integration.
+
+Extensions make it possible to adapt browsing to individual needs, from productivity tools to additional website controls.
+
+Because Lunex uses Electron, extension compatibility is not identical to Google Chrome. Some extensions may require additional support or may not function correctly.
+
+### 🤖 AI, without leaving your workflow
+
+Lunex explores integrated access to web-based AI services through a dedicated interface.
+
+The goal is to make AI assistance available alongside browsing, rather than forcing constant switching between unrelated applications.
+
+The integration architecture is intended to remain flexible as AI services evolve.
+
+Support for specific services depends on compatibility, provider requirements, and the Lunex release.
+
+### 🔎 Search freedom
+
+Different people prefer different search engines.
+
+Lunex is designed around the ability to choose how searches are performed, rather than assuming one search provider fits everyone.
+
+### 🔐 Permission boundaries
+
+The browser's development includes attention to separating permissions and capabilities between browsing environments.
+
+This is especially relevant to sensitive capabilities such as location, camera, microphone, and downloads.
+
+The exact protections depend on the mode and implementation. They should be verified before being relied upon as security guarantees.
+
+---
+
+## Built on a familiar foundation
+
+Lunex uses established web technologies to create its own desktop browser experience.
+
+```mermaid
+flowchart TD
+    A["🌙 LUNEX BROWSER"] --> B["Lunex Interface"]
+    A --> C["Browsing Environments"]
+    A --> D["Browser Integrations"]
+
+    B --> E["Tabs · Navigation · Customization"]
+
+    C --> F["Normal Mode"]
+    C --> G["Private Mode"]
+    C --> H["Tor Mode"]
+
+    D --> I["Extensions"]
+    D --> J["AI Services"]
+    D --> K["Search Engines"]
+
+    F --> L["Electron / Chromium"]
+    G --> L
+    H --> L
+    L --> M["Modern Web Platform"]
+```
+
+### Chromium — The web engine
+
+Chromium provides the rendering technology behind Lunex, enabling compatibility with modern web standards and websites.
+
+### Electron — The desktop foundation
+
+Electron provides the application framework that combines Chromium with desktop capabilities and custom application logic.
+
+### Lunex — The browser experience
+
+The Lunex project builds the user interface, browsing-mode integration, application behavior, and additional features around that foundation.
+
+This approach enables independent browser development without maintaining an entirely new web-rendering engine.
+
+---
+
+## Privacy, explained properly
+
+Privacy is an important part of Lunex, but it's important to distinguish between **privacy-oriented design** and **verified security guarantees**.
+
+| Question | What you should know |
 |---|---|
-| Browser interface | Improve consistency, usability, and responsiveness |
-| Private sessions | Refine isolation and data persistence behavior |
-| Tor integration | Improve routing reliability and privacy boundaries |
-| Extensions | Expand compatibility and stability |
-| AI integration | Improve access and usability |
-| Performance | Reduce unnecessary startup and runtime overhead |
-| Security | Review isolation, permissions, and dependency updates |
-| Customization | Expand useful appearance and interface options |
+| Does Private Mode hide my IP? | No. Private browsing alone does not provide network anonymity. |
+| Does Tor Mode hide my public IP? | Tor routing can conceal it from destination websites when traffic is correctly routed. |
+| Is Tor Mode equivalent to Tor Browser? | No. Equivalent anonymity protections have not been established. |
+| Does RAM-only mean zero traces? | No. Operating systems and external services may retain information. |
+| Does Chromium make Lunex secure? | Not automatically. Application security depends on implementation and updates. |
+| Are extensions completely isolated? | Extension permissions and behavior require separate evaluation. |
+| Has Lunex passed an independent security audit? | No such audit is documented here. |
 
-These are development priorities, not guaranteed release commitments.
+### Security is an ongoing process.
 
----
+A browser handles untrusted websites, external content, and potentially sensitive user information.
 
-## Performance matters
+For Lunex, important engineering priorities include:
 
-A browser should feel responsive from the moment it opens.
+- Reliable separation between browsing environments.
+- Secure handling of browser permissions.
+- Keeping Chromium and Electron dependencies updated.
+- Preventing unnecessary persistence of private-session data.
+- Reviewing Tor traffic routing and potential leaks.
+- Testing extension compatibility and isolation.
+- Documenting data handling and security limitations.
 
-Lunex development pays attention to startup behavior, tab interaction, interface responsiveness, and memory usage.
-
-Because Lunex is built with Electron and Chromium, performance will depend on the operating system, hardware, number of active tabs, extensions, and application version.
-
-**No unsupported performance claims.**
-
-Lunex does not currently claim to be faster, lighter, or more memory-efficient than Chrome, Firefox, Brave, or other established browsers without reproducible benchmark evidence.
-
-Future performance comparisons should document hardware, browser versions, test conditions, and methodology.
+Lunex should not be considered independently security-certified simply because it uses established technologies.
 
 ---
 
-## What Lunex is — and what it isn't
+## Performance without the hype
 
-**Lunex is:**
+Speed is more than a benchmark number.
 
-- An independently developed Chromium/Electron desktop browser.
-- A project focused on interface design, browsing flexibility, and privacy-oriented functionality.
-- An evolving alternative browser experience.
-- A work in progress with its own design direction and technical challenges.
+It's how quickly a browser starts, how smoothly tabs respond, how consistently pages load, and how efficiently resources are handled.
 
-**Lunex is not:**
+Lunex development focuses on improving:
 
-- A completely new browser engine.
-- An official Google, Chromium, Electron, or Tor product.
-- A replacement for the Tor Browser's tested anonymity model.
-- A guarantee of total anonymity or complete protection against tracking.
-- A finished or independently security-certified browser.
+**Startup responsiveness** · **Tab interaction** · **Interface performance** · **Memory management** · **Application stability**
+
+Because Lunex is based on Electron and Chromium, it inherits both their capabilities and their resource requirements.
+
+Performance varies with hardware, operating system, active websites, extensions, and application version.
+
+Lunex does not claim to outperform established browsers without reproducible benchmark results.
+
+---
+
+## The journey so far
+
+<text>**Current release: v1.2.0**</text>
+
+Lunex has grown from an independent browser concept into an evolving desktop application with its own interface, browsing environments, and integrations.
+
+Version 1.2.0 represents the current development milestone.
+
+The project remains under active development. Features may be incomplete, experimental, or subject to change.
+
+### Development roadmap
+
+The following roadmap describes intended directions rather than guaranteed release dates.
+
+| Priority | Area | Direction |
+|---|---|---|
+| 🔵 Ongoing | **Interface refinement** | Better consistency, animations, responsiveness, and visual polish. |
+| 🔵 Ongoing | **Browser stability** | Improve tab handling, navigation, and reliability. |
+| 🔵 Ongoing | **Extension compatibility** | Broader support for Chromium-based extensions. |
+| 🟣 Planned | **Stronger session isolation** | Further review and refinement of private and Tor environments. |
+| 🟣 Planned | **Expanded customization** | More control over appearance and browsing preferences. |
+| 🟣 Planned | **AI workflow improvements** | More seamless integration with supported AI services. |
+| 🟣 Planned | **Privacy verification** | Better documentation, testing, and review of privacy boundaries. |
+| 🟣 Planned | **Performance optimization** | Reduce unnecessary overhead and improve startup behavior. |
+| 🟣 Planned | **Update and release reliability** | Improve the maintenance and release process. |
+
+The roadmap will evolve as features are implemented, tested, and prioritized.
 
 ---
 
 ## Frequently asked questions
 
-### What exactly is Lunex?
+### What is Lunex Browser?
 
-Lunex is an independently developed desktop web browser project that uses Chromium and Electron as its technical foundation.
+Lunex is an independent Chromium-based desktop web browser developed using Electron.
 
-It combines standard browsing functionality with a custom interface and additional browsing environments focused on privacy and flexibility.
+It aims to combine a modern user interface with separate browsing environments, Tor integration, extension compatibility, customization, and convenient AI access.
 
-### Is Lunex based on Chrome?
+The project is currently at version **1.2.0** and remains under active development.
 
-Lunex uses Chromium, the open-source browser project that also provides the foundation for Google Chrome and several other browsers.
+### Is Lunex based on Google Chrome?
 
-However, Lunex is not simply a renamed version of Google Chrome.
+Lunex uses Chromium, the open-source browser project that also forms the basis of Google Chrome.
 
-Its desktop application structure, interface, and project-specific functionality are developed around Chromium through Electron.
+However, Lunex is not Google Chrome and is not developed or maintained by Google.
 
-### Is Lunex a Chromium fork?
+Its application structure, user interface, and project-specific features are built using Electron and custom browser logic.
 
-Not necessarily in the traditional sense.
-
-A browser built using Electron's embedded Chromium runtime is different from maintaining a direct fork of Chromium's complete browser source code.
-
-Lunex is more accurately described as a **Chromium-based browser built with Electron**, unless the project separately maintains a modified Chromium fork.
-
-### Is Lunex safe?
-
-Lunex is designed with privacy and security considerations in mind, but its development status is important.
-
-The use of Chromium does not independently verify the security of the full application.
-
-Without a completed security audit, verified update process, and thorough testing of browsing-mode isolation, Lunex should be treated as experimental software.
-
-For sensitive activities, users should prefer a stable, fully maintained browser until Lunex's security properties have been independently validated.
-
-### Does Lunex collect user data?
-
-A definitive answer requires a documented review of the application's own telemetry, logging, crash reporting, update checks, and integrations.
-
-Using a RAM-only private session does not, by itself, establish a no-data-collection policy.
-
-A formal privacy policy and technical documentation should clarify exactly which data Lunex processes, stores, or transmits.
-
-### Is Lunex completely anonymous?
-
-No browser can responsibly promise complete anonymity.
-
-Lunex's Tor integration is intended to provide additional network privacy, but anonymity depends on more than routing traffic through Tor.
-
-Browser fingerprinting, external services, user behavior, and implementation details can all affect privacy.
-
-### Is Lunex the same as Tor Browser?
+### Is Lunex a completely new browser engine?
 
 No.
 
-Tor Browser is a specialized browser developed by the Tor Project with protections designed specifically for anonymity and resistance to tracking.
+Lunex does not develop its own rendering engine.
 
-Lunex's Tor mode is a separate implementation and should not be assumed to provide equivalent protections.
+It uses Chromium's web technologies through Electron and focuses development on the desktop browser application, interface, and integrated functionality.
+
+### Is Lunex safe to use?
+
+Lunex is an experimental browser project with security and privacy goals.
+
+However, a secure browser requires more than a reputable rendering engine. Its security also depends on dependency updates, process isolation, permissions, session handling, and correct implementation.
+
+Until those properties have been thoroughly tested and independently reviewed, Lunex should not be treated as a security-certified alternative to established browsers.
+
+For highly sensitive activities, a mature, regularly updated browser is the safer choice.
+
+### Does Lunex track users?
+
+The README alone cannot establish whether Lunex collects or transmits telemetry.
+
+A definitive answer requires reviewing the source code, logging, crash reporting, update checks, and third-party integrations.
+
+A published privacy policy should describe these practices clearly.
+
+### Does Lunex store browsing history?
+
+Normal browsing is intended to support persistent browsing functionality.
+
+Private Mode is designed around temporary, RAM-focused sessions that reduce local persistence.
+
+Exact storage behavior depends on the implementation and should be tested for each release.
+
+### Does Lunex make me anonymous?
+
+No browser can guarantee complete anonymity.
+
+Lunex's Tor Mode is intended to provide additional network privacy, but fingerprinting, traffic leaks, account sign-ins, and other factors may compromise anonymity.
+
+It is not a substitute for the Tor Browser's specialized anonymity protections.
+
+### Why use Electron instead of building directly on Chromium?
+
+Electron provides a practical way to develop a desktop application using Chromium and web technologies.
+
+This allows Lunex to focus on its own interface and functionality without maintaining the complete Chromium browser codebase.
+
+The trade-off is that Electron introduces additional resource requirements and security responsibilities.
+
+### Can Lunex run Chrome extensions?
+
+Lunex is being developed with Chromium extension compatibility and Chrome Web Store integration.
+
+Not all extensions supported by Google Chrome are guaranteed to work in Electron-based applications.
+
+### Does Lunex have built-in AI?
+
+AI integration is part of the Lunex project, with a focus on convenient access to supported AI services.
+
+These services may operate through external providers and remain subject to their own privacy policies and availability.
 
 ### Is Lunex open source?
 
-The availability and terms of its source code depend on the repository and the license published by the project.
+Lunex's licensing status depends on the license published with its source code.
 
-A public GitHub repository does not automatically mean software is open source.
+Publicly accessible code is not automatically open source. An explicit open-source license is required to establish reuse, modification, and redistribution rights.
 
-The project should publish an explicit license and contribution guidelines before describing itself as open source.
+### Who is behind Lunex?
 
-### Can Lunex use Chrome extensions?
+Lunex is an independently developed browser project.
 
-Extension compatibility is part of Lunex's development.
+It is not affiliated with Google, Microsoft, Mozilla, the Tor Project, or the Electron maintainers.
 
-Because Electron is not identical to the full Google Chrome browser, some Chrome extensions may not function correctly or may require additional compatibility work.
+### What is the goal of Lunex?
 
-### Who develops Lunex?
+The long-term goal is to build a recognizable, customizable desktop browser that combines modern web compatibility with clearer browsing environments, useful integrations, and thoughtful design.
 
-Lunex is an independent browser development project.
+Lunex is intended to evolve into a practical alternative browser experience rather than a copy of an existing product.
 
-It is not a product of Google, Microsoft, Mozilla, the Tor Project, or the Electron maintainers.
+### Is version 1.2.0 a stable release?
 
-### Is Lunex ready for everyday use?
+Version 1.2.0 is the current development version.
 
-Some core browsing functionality may already be usable, but version `0.8.12` remains a development build.
-
-Users should expect incomplete functionality and should not rely on Lunex as their only browser for security-sensitive tasks at this stage.
+The version number alone does not establish production readiness. Stability, security, and feature completeness require testing and documented release criteria.
 
 ---
 
-## The direction
+## Looking ahead
 
-Lunex started with a simple idea:
+Lunex isn't finished, and that's part of the project.
 
-**A browser should be more than a window for websites.**
+Every release is an opportunity to refine the interface, improve performance, strengthen privacy boundaries, and rethink features that don't work as well as they should.
 
-It should offer a clear interface, meaningful choices, useful integrations, and better control over how different browsing activities are handled.
+The ambition is not to become the biggest browser.
 
-The project is still evolving. Not every feature is complete, and not every technical challenge has been solved.
+It's to create a browser with its own identity — one that feels considered, useful, and genuinely different.
 
-But the direction is clear.
-
-Build something recognizable. Make it useful. Improve it with every release.
-
-And keep the experience focused on the person using it.
+**Independent by design. Built to evolve.**
 
 ---
 
-## Contributing and feedback
+### 🌙 Lunex Browser
 
-Ideas, bug reports, and constructive feedback can help shape Lunex.
+**Your browser. Your rules.**
 
-If you discover a problem, open a GitHub Issue with the relevant version, operating system, reproduction steps, and expected behavior.
+`Version 1.2.0` · `Chromium` · `Electron` · `Independent Development`
 
-Contributions should follow the repository's published contribution and licensing rules.
-
-For security vulnerabilities, use a private reporting channel when one is available rather than publishing exploit details in a public Issue.
-
----
-
-<sub>Lunex Browser · Development version 0.8.12</sub>
-
-<sub>Independent project. Chromium, Electron, Tor, and other product names belong to their respective owners.</sub>
-
-**Made to explore differently. 🌙**
+*Lunex is an independent software project. All third-party product names and trademarks belong to their respective owners.*
