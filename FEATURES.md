@@ -1,5 +1,7 @@
 # Lunex — Complete Feature Reference
 
+official Website https://lunex-browser.base44.app
+
 > **The details behind the browser.** A practical inventory of browsing tools, privacy modes, integrations, interface behavior, and performance characteristics. For the introduction, screenshots, and project overview, see the main [README](README.md).
 
 **Reference release:** `1.2.0` · **Web engine:** `Chromium` · **Desktop foundation:** `Electron` (documented release) · **Development:** active
