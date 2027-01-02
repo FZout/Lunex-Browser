@@ -1,8 +1,10 @@
-# 🌙 Lunex
+<h1 align="center"><img src="./lunex-readme/banner.png" width="100%" alt="🌙 Lunex"></h1>
 
-### The web, on your terms.
+![Version 1.2.0 · Engine Chromium · Framework Electron · Active Development](./lunex-readme/status.png)
 
-**Your space. Your privacy. Your way to explore.**
+<h2 align="center">The web, on your terms.</h2>
+
+<p align="center"><strong>Your space. Your privacy. Your way to explore.</strong></p>
 
 The web is yours to explore. Your browser should feel that way, too.
 
@@ -12,12 +14,7 @@ Not another browser trying to do everything.
 
 **A browser built to do things differently.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-1.2.0-9B7CF7?style=for-the-badge&labelColor=151321" alt="Version 1.2.0">
-  <img src="https://img.shields.io/badge/Engine-Chromium-4285F4?style=for-the-badge&labelColor=151321" alt="Chromium">
-  <img src="https://img.shields.io/badge/Framework-Electron-9FEAF9?style=for-the-badge&labelColor=151321" alt="Electron">
-  <img src="https://img.shields.io/badge/Status-Active_Development-5EC99A?style=for-the-badge&labelColor=151321" alt="Active Development">
-</p>
+![Lunex new tabs with the savanna, canyon and lake backgrounds. The middle window shows the search engine menu.](./lunex-readme/windows.png)
 
 ---
 
@@ -47,30 +44,7 @@ Sometimes you want convenience. Sometimes you want less information left behind.
 
 Lunex brings those choices together.
 
-```mermaid
-flowchart TB
-    L["🌙 LUNEX<br/>One browser. Different ways to explore."]
-
-    L --> N["🌐 NORMAL<br/>Everyday freedom"]
-    L --> P["🕶️ PRIVATE<br/>Less left behind"]
-    L --> T["🧅 TOR<br/>A different route"]
-
-    N --> NE["Your everyday browsing space"]
-    P --> PE["RAM-focused private sessions"]
-    T --> TE["Tor network connectivity"]
-
-    classDef lunex fill:#21143d,stroke:#9b78f9,color:#ffffff,stroke-width:3px
-    classDef normal fill:#102c48,stroke:#57adff,color:#ffffff,stroke-width:2px
-    classDef private fill:#29233c,stroke:#c0a3ff,color:#ffffff,stroke-width:2px
-    classDef tor fill:#20372c,stroke:#77d6a0,color:#ffffff,stroke-width:2px
-    classDef detail fill:#171923,stroke:#55566a,color:#e5e7eb
-
-    class L lunex
-    class N normal
-    class P private
-    class T tor
-    class NE,PE,TE detail
-```
+![Lunex — One browser. Different ways to explore. Normal — Everyday freedom. Your everyday browsing space. Private — Less left behind. RAM-focused private sessions. Tor — A different route. Tor network connectivity.](./lunex-readme/modes.png)
 
 ### 🌐 Normal Mode — Your everyday space.
 
@@ -126,6 +100,23 @@ An organized tab interface designed to make navigation comfortable and keep the 
 
 Customization is part of Lunex's direction, with the goal of giving users meaningful control over their browsing experience.
 
+<p align="center">
+  <a href="./lunex-readme/savanna.webp"><img width="32%" src="./lunex-readme/savanna.webp" alt="Savanna background with search and shortcuts"></a>
+  <a href="./lunex-readme/lake.webp"><img width="32%" src="./lunex-readme/lake.webp" alt="Lake background with an analog clock and date"></a>
+  <a href="./lunex-readme/search.webp"><img width="32%" src="./lunex-readme/search.webp" alt="Canyon background with tabs and the search engine menu"></a>
+</p>
+
+<details>
+<summary>View full-size screenshots</summary>
+
+![Lunex with a savanna background and a shortcut dock](./lunex-readme/savanna.webp)
+
+![Lunex with a lake background, clock and date](./lunex-readme/lake.webp)
+
+![Lunex with the search engine menu open](./lunex-readme/search.webp)
+
+</details>
+
 ### ⚡ Familiar foundations, fresh experience
 
 Chromium provides modern website compatibility, while Lunex focuses on building its own interface and application behavior around it.
@@ -169,6 +160,8 @@ Instead of treating AI as a separate destination, the goal is to make it accessi
 
 Integrations may involve external providers, each with its own availability, terms, and privacy practices.
 
+![Wikipedia and the Google Gemini sidebar open side by side in Lunex.](./lunex-readme/assistant.webp)
+
 **Less switching. More exploring.**
 
 ---
@@ -179,33 +172,7 @@ Lunex doesn't attempt to reinvent the entire web engine.
 
 It builds on established technology and focuses on creating a different browser experience.
 
-```mermaid
-flowchart TB
-    A["🌙 LUNEX BROWSER"]
-
-    A --> B["Interface & Experience"]
-    A --> C["Browsing Environments"]
-    A --> D["Integrations"]
-
-    B --> E["Tabs · Navigation · Customization"]
-    C --> F["Normal · Private · Tor"]
-    D --> G["Extensions · AI · Search"]
-
-    E --> H["Electron Application"]
-    F --> H
-    G --> H
-
-    H --> I["Chromium Web Engine"]
-    I --> J["Modern Websites & Web Standards"]
-
-    classDef primary fill:#241542,stroke:#a78bfa,color:#fff,stroke-width:3px
-    classDef feature fill:#17243a,stroke:#6f9ff8,color:#fff
-    classDef foundation fill:#18352f,stroke:#63c9a5,color:#fff
-
-    class A primary
-    class B,C,D,E,F,G feature
-    class H,I,J foundation
-```
+![Lunex Browser — Interface & Experience (Tabs · Navigation · Customization), Browsing Environments (Normal · Private · Tor) and Integrations (Extensions · AI · Search) above Electron Application, Chromium Web Engine and Modern Websites & Web Standards.](./lunex-readme/architecture.png)
 
 ### Chromium — The web foundation
 
@@ -255,7 +222,7 @@ The project aims to improve these boundaries through ongoing development, testin
 
 ## Built to evolve.
 
-<text>**Current version: 1.2.0**</text>
+**Current version: 1.2.0**
 
 Lunex is an independent project in active development.
 
@@ -293,13 +260,17 @@ The priorities are straightforward:
 
 ## Questions worth answering.
 
-### What is Lunex?
+<details>
+<summary><strong>What is Lunex?</strong></summary>
 
 Lunex is an independently developed desktop browser built using Chromium and Electron.
 
 It combines standard web browsing with a custom interface, separate browsing environments, privacy-oriented features, and additional integrations.
 
-### Is Lunex based on Chrome?
+</details>
+
+<details>
+<summary><strong>Is Lunex based on Chrome?</strong></summary>
 
 Lunex uses Chromium, the open-source browser project that also powers Google Chrome and several other browsers.
 
@@ -307,13 +278,19 @@ Lunex itself is a separate application built with Electron and its own interface
 
 It is not developed by Google.
 
-### Is Lunex a Chromium fork?
+</details>
+
+<details>
+<summary><strong>Is Lunex a Chromium fork?</strong></summary>
 
 Lunex is more accurately described as a Chromium-based Electron browser unless the project maintains a separate fork of Chromium's source code.
 
 Using Chromium through Electron is not the same as maintaining a complete Chromium browser fork.
 
-### Is Lunex secure?
+</details>
+
+<details>
+<summary><strong>Is Lunex secure?</strong></summary>
 
 Lunex is developed with security and privacy considerations, but it remains an experimental browser project.
 
@@ -323,7 +300,10 @@ No independent security certification is established by this README.
 
 For highly sensitive browsing, users should rely on a mature, regularly maintained browser until Lunex's security properties have been thoroughly verified.
 
-### Does Lunex collect personal information?
+</details>
+
+<details>
+<summary><strong>Does Lunex collect personal information?</strong></summary>
 
 A definitive answer requires a documented review of telemetry, logging, crash reporting, update checks, and third-party integrations.
 
@@ -331,13 +311,19 @@ RAM-only browsing sessions do not automatically establish a no-data-collection p
 
 A formal privacy policy should describe these practices.
 
-### Does Private Mode leave absolutely no traces?
+</details>
+
+<details>
+<summary><strong>Does Private Mode leave absolutely no traces?</strong></summary>
 
 No.
 
 Private Mode is designed to reduce persistent local browsing information, but operating systems, external services, websites, and network providers may still retain data.
 
-### Does Tor Mode make me anonymous?
+</details>
+
+<details>
+<summary><strong>Does Tor Mode make me anonymous?</strong></summary>
 
 Tor routing can improve network privacy, but it does not guarantee complete anonymity.
 
@@ -345,13 +331,19 @@ Browser fingerprinting, traffic leaks, account sign-ins, and other factors may c
 
 Lunex is not a replacement for the official Tor Browser's specialized anonymity protections.
 
-### Can Lunex use Chrome extensions?
+</details>
+
+<details>
+<summary><strong>Can Lunex use Chrome extensions?</strong></summary>
 
 Extension compatibility is part of Lunex development.
 
 Some Chromium extensions may work, while others may be incompatible with Electron or require additional support.
 
-### Does Lunex have built-in AI?
+</details>
+
+<details>
+<summary><strong>Does Lunex have built-in AI?</strong></summary>
 
 AI integration is part of Lunex's development direction.
 
@@ -359,25 +351,37 @@ The goal is to provide convenient access to supported AI services within the bro
 
 Specific integrations and their capabilities depend on the release and external providers.
 
-### Why Electron?
+</details>
+
+<details>
+<summary><strong>Why Electron?</strong></summary>
 
 Electron allows Lunex to combine Chromium's web capabilities with desktop application functionality and a custom interface.
 
 This makes independent browser development more accessible, although it also introduces resource and security trade-offs.
 
-### Is Lunex open source?
+</details>
+
+<details>
+<summary><strong>Is Lunex open source?</strong></summary>
 
 The project's licensing status depends on the license published alongside its source code.
 
 A public repository alone does not establish an open-source license.
 
-### Who develops Lunex?
+</details>
+
+<details>
+<summary><strong>Who develops Lunex?</strong></summary>
 
 Lunex is an independent browser development project.
 
 It is not affiliated with Google, Microsoft, Mozilla, the Tor Project, or the Electron maintainers.
 
-### Is Lunex ready for everyday use?
+</details>
+
+<details>
+<summary><strong>Is Lunex ready for everyday use?</strong></summary>
 
 Lunex is currently at version 1.2.0 and remains under active development.
 
@@ -385,11 +389,16 @@ Some features may be incomplete, experimental, or subject to change.
 
 The version number alone does not establish production readiness.
 
-### What makes Lunex different?
+</details>
+
+<details>
+<summary><strong>What makes Lunex different?</strong></summary>
 
 Lunex combines a custom desktop interface with multiple browsing environments, privacy-oriented architecture, and integrations such as extensions and AI access.
 
 Its distinguishing goal is to bring these capabilities together in an experience that feels cohesive rather than overloaded.
+
+</details>
 
 ---
 
@@ -413,10 +422,9 @@ But the goal has never been to build another browser that looks and feels exactl
 
 ---
 
-### 🌙 Lunex Browser
-
-**The web, on your terms.**
-
-`v1.2.0` · `Chromium` · `Electron` · `Independent Development`
+<p align="center"><img width="76" src="./lunex-readme/logo.webp" alt="Lunex logo"></p>
+<h3 align="center">🌙 Lunex Browser</h3>
+<p align="center"><strong>The web, on your terms.</strong></p>
+<p align="center"><code>v1.2.0</code> · <code>Chromium</code> · <code>Electron</code> · <code>Independent Development</code></p>
 
 *Lunex is an independent project. Chromium, Electron, Tor, and other third-party names and trademarks belong to their respective owners.*
