@@ -1,6 +1,6 @@
-<h1 align="center"><img src="./lunex-readme/banner.png" width="100%" alt="🌙 Lunex"></h1>
+<h1 align="center"><img src="./lunex-banner.png" width="100%" alt="🌙 Lunex"></h1>
 
-![Version 1.2.0 · Engine Chromium · Framework Electron · Active Development](./lunex-readme/status.png)
+![Version 1.2.0 · Engine Chromium · Framework Electron · Active Development](./lunex-status.png)
 
 <h2 align="center">The web, on your terms.</h2>
 
@@ -14,7 +14,7 @@ Not another browser trying to do everything.
 
 **A browser built to do things differently.**
 
-![Lunex new tabs with the savanna, canyon and lake backgrounds. The middle window shows the search engine menu.](./lunex-readme/windows.png)
+![Three Lunex windows with the search engine menu open in the center window.](./lunex-windows.png)
 
 ---
 
@@ -44,7 +44,7 @@ Sometimes you want convenience. Sometimes you want less information left behind.
 
 Lunex brings those choices together.
 
-![Lunex — One browser. Different ways to explore. Normal — Everyday freedom. Your everyday browsing space. Private — Less left behind. RAM-focused private sessions. Tor — A different route. Tor network connectivity.](./lunex-readme/modes.png)
+![Lunex — One browser. Different ways to explore. Normal — Everyday freedom. Your everyday browsing space. Private — Less left behind. RAM-focused private sessions. Tor — A different route. Tor network connectivity.](./lunex-modes.png)
 
 ### 🌐 Normal Mode — Your everyday space.
 
@@ -100,23 +100,6 @@ An organized tab interface designed to make navigation comfortable and keep the 
 
 Customization is part of Lunex's direction, with the goal of giving users meaningful control over their browsing experience.
 
-<p align="center">
-  <a href="./lunex-readme/savanna.webp"><img width="32%" src="./lunex-readme/savanna.webp" alt="Savanna background with search and shortcuts"></a>
-  <a href="./lunex-readme/lake.webp"><img width="32%" src="./lunex-readme/lake.webp" alt="Lake background with an analog clock and date"></a>
-  <a href="./lunex-readme/search.webp"><img width="32%" src="./lunex-readme/search.webp" alt="Canyon background with tabs and the search engine menu"></a>
-</p>
-
-<details>
-<summary>View full-size screenshots</summary>
-
-![Lunex with a savanna background and a shortcut dock](./lunex-readme/savanna.webp)
-
-![Lunex with a lake background, clock and date](./lunex-readme/lake.webp)
-
-![Lunex with the search engine menu open](./lunex-readme/search.webp)
-
-</details>
-
 ### ⚡ Familiar foundations, fresh experience
 
 Chromium provides modern website compatibility, while Lunex focuses on building its own interface and application behavior around it.
@@ -160,7 +143,9 @@ Instead of treating AI as a separate destination, the goal is to make it accessi
 
 Integrations may involve external providers, each with its own availability, terms, and privacy practices.
 
-![Wikipedia and the Google Gemini sidebar open side by side in Lunex.](./lunex-readme/assistant.webp)
+![Product illustration of a lunar article beside the Google Gemini sidebar in Lunex.](./lunex-assistant.png)
+
+<sub>Illustration of the Gemini sidebar in Lunex.</sub>
 
 **Less switching. More exploring.**
 
@@ -172,7 +157,7 @@ Lunex doesn't attempt to reinvent the entire web engine.
 
 It builds on established technology and focuses on creating a different browser experience.
 
-![Lunex Browser — Interface & Experience (Tabs · Navigation · Customization), Browsing Environments (Normal · Private · Tor) and Integrations (Extensions · AI · Search) above Electron Application, Chromium Web Engine and Modern Websites & Web Standards.](./lunex-readme/architecture.png)
+![Lunex Browser — Interface & Experience (Tabs · Navigation · Customization), Browsing Environments (Normal · Private · Tor) and Integrations (Extensions · AI · Search) above Electron Application, Chromium Web Engine and Modern Websites & Web Standards.](./lunex-architecture.png)
 
 ### Chromium — The web foundation
 
@@ -422,7 +407,7 @@ But the goal has never been to build another browser that looks and feels exactl
 
 ---
 
-<p align="center"><img width="76" src="./lunex-readme/logo.webp" alt="Lunex logo"></p>
+<p align="center"><img width="76" src="./lunex-logo.png" alt="Lunex logo"></p>
 <h3 align="center">🌙 Lunex Browser</h3>
 <p align="center"><strong>The web, on your terms.</strong></p>
 <p align="center"><code>v1.2.0</code> · <code>Chromium</code> · <code>Electron</code> · <code>Independent Development</code></p>
